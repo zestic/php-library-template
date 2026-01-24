@@ -20,6 +20,9 @@ Thumbs.db
 # Logs
 *.log
 
+# PHP CS Fixer cache
+.php-cs-fixer.cache
+
 # Temporary files
 *.tmp
 *.temp
